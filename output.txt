@@ -1,0 +1,5 @@
+hello from input.txt
+
+hello from append.txt
+
+Date Created Mon Mar 16 2026 17:28:40 GMT+0530 (India Standard Time)

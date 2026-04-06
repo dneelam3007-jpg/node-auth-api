@@ -1,0 +1,14 @@
+
+
+/* Style for the heading */
+h1 {
+    color:red; /* Sea green color */
+    font-size: 36px;
+}
+
+/* Style for the paragraph */
+p {
+    color: #555555; /* Dark gray color */
+    font-size: 18px;
+    line-height: 1.6;
+}

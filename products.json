@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Laptop",
+        "price": 55000,
+        "brand": "HP",
+        "inStock": "Yes"
+    },
+    {
+        "id": 2,
+        "name": "Smartphone",
+        "price": 20000,
+        "brand": "Samsung",
+        "inStock": "Yes"
+    },
+    {
+        "id": 3,
+        "name": "Headphones",
+        "price": 1500,
+        "brand": "Boat",
+        "inStock": "Yes"
+    },
+    {
+        "id": 4,
+        "name": "Keyboard",
+        "price": 800,
+        "brand": "Logitech",
+        "inStock": "Yes"
+    }
+]
