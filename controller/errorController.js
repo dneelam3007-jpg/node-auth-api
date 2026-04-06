@@ -1,6 +1,6 @@
 const CustomError = require('./../utils/customerror');
 
-// 🔵 DEVELOPMENT → show EVERYTHING
+//  DEVELOPMENT → show EVERYTHING
 const devErrors = (res, error) => {
     console.log("ENV:", process.env.NODE_ENV);
 
@@ -13,7 +13,7 @@ const devErrors = (res, error) => {
     });
 };
 
-// 🔴 HANDLE KNOWN ERRORS
+//  HANDLE KNOWN ERRORS
 const castErrorHandler = (err) => {
     const msg = `Invalid value ${err.value} for field ${err.path}`;
     return new CustomError(msg, 400);
@@ -36,7 +36,7 @@ const handleexpirejwt=(err)=>{
 const handlejwterror=(err)=>{
     return new CustomError('Invalid token Please login again!',401)
 }
-// 🔴 PRODUCTION → show SAFE info only
+//  PRODUCTION → show SAFE info only
 const prodError = (res, error) => {
     if (error.isOperational) {
         res.status(error.statusCode).json({
@@ -51,19 +51,19 @@ const prodError = (res, error) => {
     }
 };
 
-// 🌍 GLOBAL ERROR HANDLER
+//  GLOBAL ERROR HANDLER
 module.exports = (error, req, res, next) => {
 
     // Default values
     error.statusCode = error.statusCode || 500;
     error.status = error.status || 'error';
 
-    // 🔵 DEVELOPMENT MODE
+    //  DEVELOPMENT MODE
     if (process.env.NODE_ENV === 'development') {
         devErrors(res, error);
     } 
     
-    // 🔴 PRODUCTION MODE (or fallback)
+    // PRODUCTION MODE (or fallback)
     else {
         let err = error;
 
